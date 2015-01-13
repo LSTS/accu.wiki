@@ -5,7 +5,7 @@ In the Welcome screen choose:
 <br>
 When asked: `Would you like to create an Android Studio project for the sources...` say `yes` and keep pressing `next/ok/overwrite/finish` make sure the paths are all correct
 <br>
-Press the green play button `Shift+F10`
+To run: Press the green play button `Shift+F10`
 
 
 ***
