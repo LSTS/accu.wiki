@@ -16,9 +16,9 @@ Check Android API Level in
 [AndroidManifest.xml](https://github.com/LSTS/accu/blob/master/AndroidManifest.xml), 
 loook for:
 <br>
-`<uses-sdk android:minSdkVersion="X" android:targetSdkVersion="Y" />`
+`<uses-sdk android:minSdkVersion="X" />`
 <br>
-The targetSdkVersion will be used in the build process. That's the one you need to have.
+You need to have X API level or above
 <br>
 Make sure to select the **whole folder** of the API Level Required.
 
