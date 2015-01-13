@@ -14,7 +14,7 @@ Things needed:
 Install the Android API, at the time of writing: Android 5.0(API 21).
 <br>
 Check Android API Level in 
-[AndroidManifest.xml](https://github.com/LSTS/ASA/blob/master/AndroidManifest.xml), 
+[AndroidManifest.xml](https://github.com/LSTS/accu/blob/master/AndroidManifest.xml), 
 loook for:
 <br>
 `<uses-sdk android:minSdkVersion="X" android:targetSdkVersion="Y" />`
