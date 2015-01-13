@@ -15,6 +15,10 @@ Place the project folder in your workspace to avoid references problems.
 Import existing projects
 <br>
 Select accu folder and `finish`
+
+***
+
+To Run:
 <br>
 Right Click accu project and choose: Run As->Android Application
 
