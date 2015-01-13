@@ -20,7 +20,7 @@ Right Click accu project and choose: Run As->Android Application
 
 ***
 
-If you cannot choose your device, please restart adb server with root permissions, in your Androidsdk/platform-tools folder:
+If you cannot choose your device, please restart adb server with root permissions, in a terminal on your Androidsdk/platform-tools folder:
 <br>
 `./adb kill-server`
 <br>
