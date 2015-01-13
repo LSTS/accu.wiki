@@ -2,11 +2,10 @@ Things needed:
 * [JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (tested with [openjdk](http://openjdk.java.net/))
 * [Eclipse](https://www.eclipse.org/) 
 (tested with [Luna](https://www.eclipse.org/downloads/packages/eclipse-ide-java-developers/lunasr1))
-**OR** [Android Studio](http://developer.android.com/sdk/index.html#top): [Instructions to import using Android Studio](https://github.com/LSTS/asa/wiki/Import-using-Android-Studio)
+**OR** [Android Studio](http://developer.android.com/sdk/index.html#top): [Instructions to import using Android Studio](https://github.com/LSTS/accu/wiki/Android-Studio-Import-Github-Project)
 * [Android SDK](http://developer.android.com/sdk/index.html#download)
 * [Eclipse Android Plugin](http://developer.android.com/sdk/installing/installing-adt.html)
 * Android SDK Packages for the target Android SDK Version.
-[Instructions to import using Android Studio](https://github.com/LSTS/accu/wiki/Android-Studio-Import-Github-Project)
 
 #### Installing required Android SDK Packages
 [Open the Android SDK Manager](http://developer.android.com/tools/help/sdk-manager.html):
