@@ -23,13 +23,17 @@ ACCU was developed with two goals in mind: Portability and the possibility to op
 
 ### Installation
 
-Make sure you have the option to install from unknown sources checked under Settings->Security.
-To install ACCU on your Android device you need to download and install the ACCU application package (APK) You can always download the latest release from Github and install it on you phone: https://github.com/LSTS/accu/releases. ACCU requires permissions to send SMSes as it can be used by other CCU (like Neptus) as an SMS relay.
+Make sure you have the option to install from unknown sources checked under Settings > Security of your Android device.
 
-## Timeline
+To install ACCU on your Android device you need to download and install the ACCU application package (APK) from the releases page.
 
-1. Check the System List to see how many vehicles are inside the network(don't forget to turn on wi-fi), the device’s wifi network must be configured with subnet mask of 16 bits, otherwise it won’t be able to communicate with the other systems.
-2. Connect to a vehicle using a long-press selection from the visible vehicles from this panel(normally a vehicle is ready to operate if the selection mode is with a light blue color). After you select the vehicle it will be shown a toast with the message “Main System change to ...” to the current selected vehicle and a (M) right to the name.
-3. Switch to Entity List Panel and check vehicle readiness before starting teleoperation.
-4. Switch to the Tele-Operation panel and choose one of the layout modes by pressing the menu button.
-5. Verify if the vehicle is inside the vision field of the user. Use the Finder and Vehicle State panels to check the status and position of the vehicle.
+ACCU requires permissions to send SMS as it can be used by other CCU (like Neptus) as an SMS relay.
+
+## Timeline for Tele-operation
+
+1. Turn on Wi-Fi. Beware of the netmask to communicate with all vehicles on the network (typically 16)
+2. Check the 'System List' to view all systems on the network.
+3. Connect to a vehicle with a long-press (typically a vehicle is ready to operate if the selection mode is with a light blue color). Once system is selected you will be toasted with “Main System change to ...”. Notice a "(M)" next to the vehicle name.
+4. Switch to Entity List Panel to view vehicle readiness before starting teleoperation.
+5. Switch to the Tele-Operation panel and choose one of the layout modes by pressing the menu button.
+6. Verify if the vehicle is inside the vision field of the user. Use the Finder and Vehicle State panels to check the status and position of the vehicle. Have fun
